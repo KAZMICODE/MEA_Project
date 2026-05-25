@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data files (too large / sensitive)
+data/*.xlsx
+data/*.csv
+data/ML_MEA_saved_models/*.pth
+
+# Generated results
+results/
+*.yaml
+
+# macOS system file
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
